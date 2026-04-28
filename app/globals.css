@@ -1,0 +1,86 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fff6eb;
+  color: #1f2328;
+}
+
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+  display: grid;
+  gap: 1rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.subtitle {
+  margin: 0;
+}
+
+.panel {
+  background: #ffffff;
+  border: 1px solid #f0d7bd;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.grid {
+  display: grid;
+  gap: 0.7rem;
+}
+
+input,
+select,
+button {
+  font: inherit;
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #c9b8a4;
+}
+
+button {
+  border: none;
+  background: #df4b24;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.friendList,
+.recommendations {
+  padding-left: 1rem;
+  margin-top: 1rem;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.6rem;
+  border: 1px solid #dac3a9;
+  border-radius: 999px;
+}
+
+.explain {
+  margin-top: 0.25rem;
+  color: #464d54;
+}
